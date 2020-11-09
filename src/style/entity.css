@@ -1,0 +1,74 @@
+.entity-container {
+  height: 100%;
+}
+
+.entity-header {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0 10px;
+}
+
+.entity-search {
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.entity-button-group {
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-right: 10px;
+}
+
+.entity-button-group>.el-button {
+  float: none;
+}
+
+.entity-main {
+  padding: 0 10px;
+}
+
+.entity-table {
+  border-radius: 4px;
+  border: 1px solid #dcdfe6 !important;
+}
+
+.entity-table .el-table-column--selection .cell {
+  padding-right: 10px;
+}
+
+.entity-table .el-table__body-wrapper {
+  padding-bottom: 10px;
+}
+
+.entity-table.el-table--border::after,
+.entity-table.el-table--group::after,
+.entity-table.el-table::before {
+  background: none !important;
+}
+
+.entity-table.el-table--border td:nth-last-of-type(1),
+.entity-table.el-table--border th:nth-last-of-type(2) {
+  border-right: none !important;
+}
+
+.entity-footer {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0 10px;
+}
+
+.entity-pagination {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #fff;
+  height: 40px;
+  border-radius: 4px;
+  border: 1px solid #dcdfe6 !important;
+  overflow: hidden;
+}
